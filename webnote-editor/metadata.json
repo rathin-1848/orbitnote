@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Offline-first rich text word processor with local auto-save, PDF and DOCX export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
